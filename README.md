@@ -2,7 +2,7 @@
 
 A first-person 3D horror survival game built with **Python and OpenGL 3.3 Core**. The player wakes up inside an abandoned underground research facility and must collect keycards, restore power, avoid a creature, and escape.
 
-> **Gameplay video:** [Watch the gameplay recording](PASTE_YOUR_UNLISTED_YOUTUBE_LINK_HERE)
+> **Gameplay video:** [Watch the gameplay recording](horror__game.mp4)
 >
 > Replace the placeholder above with your YouTube Unlisted video link before submitting.
 
